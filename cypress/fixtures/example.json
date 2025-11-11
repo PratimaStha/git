@@ -1,0 +1,9 @@
+{
+  "test1":{
+ "username":"test@email.com",
+ "password":"abcabc"
+  },
+  "test2":{
+    "courses":"Playwright"
+  }
+}

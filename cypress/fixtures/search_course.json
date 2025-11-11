@@ -1,0 +1,19 @@
+{
+    "test1": [
+        {
+            "search": "java",
+            "course": "Java Step By Step For Testers"
+        },
+        {
+            "search": "java",
+            "course": "Selenium WebDriver 4 With Java"
+        },
+        {
+            "search": "java",
+            "course": " JavaScript for beginners"
+        }
+    ],
+    "test2": {
+        "courses": "Playwright"
+    }
+}
