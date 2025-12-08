@@ -1,7 +1,7 @@
 {
   "test1":{
  "username":"test@email.com",
- "password":"abcabc"
+ "password":"abcc"
   },
   "test2":{
     "courses":"Playwright"

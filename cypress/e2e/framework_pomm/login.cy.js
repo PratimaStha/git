@@ -16,6 +16,7 @@ describe("logn",()=>{
         login.enterEmail(gd.test1.username)
         login.enterpassword(gd.test1.password)
         login.submitLogin();
+        cy.get("//div[@data-component='button']//div[@class='dropdown']").toBeVisible();
     })
    
 })

@@ -9,6 +9,12 @@ export class LoginPage {
     enterpassword(password) {
         cy.get('#login-password').type(password)
     }
+    Login(email, password){
+         cy.get('#email').type(email)
+           cy.get('#login-password').type(password)
+            cy.get('#login').click();
+
+    }
 
     submitLogin() {
         cy.get('#login').click();
